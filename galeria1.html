@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Perfil de artista - Espacio 36. Descubre la biografía y obras de nuestros artistas destacados.">
+    <title>Artista - Espacio 36</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/galeria1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body itemscope itemtype="http://schema.org/ArtGallery">
+    <header>
+        <div class="container">
+            <h1 class="logo"><a href="index.html" itemprop="name">Espacio 36</a></h1>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="colecciones.html">Colecciones</a></li>
+                    <li><a href="artistas.html" class="active" aria-current="page">Artistas</a></li>
+                    <li><a href="exposiciones.html">Exposiciones</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="conocenos.html">Conócenos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="carrito.html" class="cart-icon" aria-label="Carrito de compras"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="artist-profile" aria-label="Perfil del artista">
+            <div class="container">
+                <div class="artist-header">
+                    <div class="artist-image">
+                        <img src="https://picsum.photos/seed/artist-profile/600/600.jpg" alt="Foto del artista" itemprop="image">
+                    </div>
+                    <div class="artist-info">
+                        <h1 itemprop="name">María González</h1>
+                        <p class="artist-specialty">Pintora contemporánea</p>
+                        <div class="artist-bio">
+                            <p>Nacida en Madrid en 1975, María González es una de las voces más destacadas de la pintura contemporánea española. Su obra explora la relación entre el ser humano y la naturaleza a través de colores vibrantes y formas orgánicas.</p>
+                            <p>Estudió Bellas Artes en la Universidad Complutense de Madrid y completó su formación en la Academia de Bellas Artes de Florencia. Desde 2000, ha expuesto en numerosas galerías de Europa y América, recibiendo varios premios internacionales por su contribución al arte contemporáneo.</p>
+                        </div>
+                        <div class="artist-awards">
+                            <h3>Reconocimientos</h3>
+                            <ul>
+                                <li>Premio Nacional de Pintura (2018)</li>
+                                <li>Medalla de Oro en la Bienal de Venecia (2015)</li>
+                                <li>Beca Guggenheim (2012)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="artist-statement" aria-label="Declaración del artista">
+            <div class="container">
+                <h2>Declaración del artista</h2>
+                <blockquote>
+                    <p>"Mi trabajo es un diálogo constante entre la memoria y la percepción. A través de la pintura, busco capturar esos momentos efímeros donde la luz transforma lo ordinario en extraordinario. Cada cuadro es un intento de congelar el tiempo y ofrecer al espectador una ventana a paisajes interiores."</p>
+                </blockquote>
+            </div>
+        </section>
+        
+        <section class="artist-artworks" aria-label="Obras del artista">
+            <div class="container">
+                <h2>Obras destacadas</h2>
+                <div class="artwork-grid">
+                    <div class="artwork-card" itemscope itemtype="http://schema.org/Painting">
+                        <div class="artwork-image">
+                            <img src="https://picsum.photos/seed/artwork1/400/500.jpg" alt="Ecos del verano" itemprop="image" loading="lazy">
+                        </div>
+                        <div class="artwork-info">
+                            <h3 itemprop="name">Ecos del verano</h3>
+                            <p class="year">2022</p>
+                            <p class="technique">Óleo sobre lienzo</p>
+                            <p class="dimensions">120 × 90 cm</p>
+                            <p class="price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                <span itemprop="price">$4,500</span>
+                                <meta itemprop="priceCurrency" content="USD">
+                            </p>
+                            <a href="#" class="btn-small">Ver detalles</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artwork-card" itemscope itemtype="http://schema.org/Painting">
+                        <div class="artwork-image">
+                            <img src="https://picsum.photos/seed/artwork2/400/500.jpg" alt="Memorias de agua" itemprop="image" loading="lazy">
+                        </div>
+                        <div class="artwork-info">
+                            <h3 itemprop="name">Memorias de agua</h3>
+                            <p class="year">2021</p>
+                            <p class="technique">Acrílico sobre lienzo</p>
+                            <p class="dimensions">100 × 100 cm</p>
+                            <p class="price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                <span itemprop="price">$3,800</span>
+                                <meta itemprop="priceCurrency" content="USD">
+                            </p>
+                            <a href="#" class="btn-small">Ver detalles</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artwork-card" itemscope itemtype="http://schema.org/Painting">
+                        <div class="artwork-image">
+                            <img src="https://picsum.photos/seed/artwork3/400/500.jpg" alt="Horizontes interiores" itemprop="image" loading="lazy">
+                        </div>
+                        <div class="artwork-info">
+                            <h3 itemprop="name">Horizontes interiores</h3>
+                            <p class="year">2020</p>
+                            <p class="technique">Mixta sobre tabla</p>
+                            <p class="dimensions">80 × 120 cm</p>
+                            <p class="price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                <span itemprop="price">$3,200</span>
+                                <meta itemprop="priceCurrency" content="USD">
+                            </p>
+                            <a href="#" class="btn-small">Ver detalles</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artwork-card" itemscope itemtype="http://schema.org/Painting">
+                        <div class="artwork-image">
+                            <img src="https://picsum.photos/seed/artwork4/400/500.jpg" alt="Raíces del tiempo" itemprop="image" loading="lazy">
+                        </div>
+                        <div class="artwork-info">
+                            <h3 itemprop="name">Raíces del tiempo</h3>
+                            <p class="year">2019</p>
+                            <p class="technique">Óleo sobre lienzo</p>
+                            <p class="dimensions">150 × 100 cm</p>
+                            <p class="price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                <span itemprop="price">$5,200</span>
+                                <meta itemprop="priceCurrency" content="USD">
+                            </p>
+                            <a href="#" class="btn-small">Ver detalles</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artwork-card" itemscope itemtype="http://schema.org/Painting">
+                        <div class="artwork-image">
+                            <img src="https://picsum.photos/seed/artwork5/400/500.jpg" alt="Silencios del alma" itemprop="image" loading="lazy">
+                        </div>
+                        <div class="artwork-info">
+                            <h3 itemprop="name">Silencios del alma</h3>
+                            <p class="year">2018</p>
+                            <p class="technique">Acrílico sobre lienzo</p>
+                            <p class="dimensions">90 × 90 cm</p>
+                            <p class="price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                <span itemprop="price">$3,500</span>
+                                <meta itemprop="priceCurrency" content="USD">
+                            </p>
+                            <a href="#" class="btn-small">Ver detalles</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artwork-card" itemscope itemtype="http://schema.org/Painting">
+                        <div class="artwork-image">
+                            <img src="https://picsum.photos/seed/artwork6/400/500.jpg" alt="Paisajes oníricos" itemprop="image" loading="lazy">
+                        </div>
+                        <div class="artwork-info">
+                            <h3 itemprop="name">Paisajes oníricos</h3>
+                            <p class="year">2017</p>
+                            <p class="technique">Mixta sobre papel</p>
+                            <p class="dimensions">70 × 100 cm</p>
+                            <p class="price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                <span itemprop="price">$2,800</span>
+                                <meta itemprop="priceCurrency" content="USD">
+                            </p>
+                            <a href="#" class="btn-small">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="artist-exhibitions" aria-label="Exposiciones del artista">
+            <div class="container">
+                <h2>Exposiciones individuales</h2>
+                <div class="exhibitions-timeline">
+                    <div class="exhibition-item">
+                        <div class="exhibition-year">2023</div>
+                        <div class="exhibition-details">
+                            <h3>"Diálogos con la luz"</h3>
+                            <p>Galería Nacional de Arte, Madrid</p>
+                        </div>
+                    </div>
+                    
+                    <div class="exhibition-item">
+                        <div class="exhibition-year">2021</div>
+                        <div class="exhibition-details">
+                            <h3>"Territorios intermedios"</h3>
+                            <p>Museo de Arte Contemporáneo, Barcelona</p>
+                        </div>
+                    </div>
+                    
+                    <div class="exhibition-item">
+                        <div class="exhibition-year">2019</div>
+                        <div class="exhibition-details">
+                            <h3>"Raíces y horizontes"</h3>
+                            <p>Galería de Arte Moderno, París</p>
+                        </div>
+                    </div>
+                    
+                    <div class="exhibition-item">
+                        <div class="exhibition-year">2017</div>
+                        <div class="exhibition-details">
+                            <h3>"Paisajes del alma"</h3>
+                            <p>Museo Guggenheim, Bilbao</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="artist-contact" aria-label="Contacto y representación">
+            <div class="container">
+                <h2>Contacto y representación</h2>
+                <div class="contact-info">
+                    <p>Para consultas sobre obras, disponibilidad o representación:</p>
+                    <p><strong>Email:</strong> <a href="mailto:contacto@mariagonzalez.art">contacto@mariagonzalez.art</a></p>
+                    <p><strong>Galería representante:</strong> Espacio 36 Galería de Arte</p>
+                    <p><strong>Teléfono:</strong> <a href="tel:+34980535599">980 535 599</a></p>
+                </div>
+                <div class="back-to-artists">
+                    <a href="artistas.html" class="btn">Volver a artistas</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about" itemprop="description">
+                    <h3>Espacio 36</h3>
+                    <p>Desde 1985, comprometidos con la promoción del arte contemporáneo y la difusión de nuevos talentos.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="colecciones.html">Colecciones</a></li>
+                        <li><a href="artistas.html">Artistas</a></li>
+                        <li><a href="exposiciones.html">Exposiciones</a></li>
+                        <li><a href="tienda.html">Tienda</a></li>
+                        <li><a href="conocenos.html">Conócenos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+                    <h3>Contacto</h3>
+                    <p itemprop="streetAddress">Dirección: Calle San Andrés, 5 Zamora 49002</p>
+                    <p itemprop="telephone">Teléfono: 980 535 599</p>
+                    <p itemprop="email">Email: galeria@espacio36.es</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/gelo.blancoblanco" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Espacio 36"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Espacio 36"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Twitter de Espacio 36"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Pinterest de Espacio 36"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+            <p>&copy; 2025 Espacio 36. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/artista-detalle.js"></script>
+    <script src="js/carrito-global.js"></script>
+</body>
+</html>

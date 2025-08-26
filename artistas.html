@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artistas - Galería de Arte</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/artistas.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo"><a href="index.html">Espacio 36</a></h1>
+            <nav>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="colecciones.html">Colecciones</a></li>
+        <li><a href="artistas.html"class="active">Artistas</a></li>
+        <li><a href="exposiciones.html">Exposiciones</a></li>
+        <li><a href="tienda.html">Tienda</a></li>
+        <li><a href="conocenos.html">Conócenos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="carrito.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a></li>
+    </ul>
+</nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Artistas</h2>
+                <p>Conoce a los talentosos artistas que exponen en nuestra galería.</p>
+            </div>
+        </section>
+
+        <section class="artists-page">
+            <div class="container">
+                <div class="artists-filter">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="painting">Pintura</button>
+                    <button class="filter-btn" data-filter="sculpture">Escultura</button>
+                    <button class="filter-btn" data-filter="photography">Fotografía</button>
+                    <button class="filter-btn" data-filter="digital">Arte Digital</button>
+                </div>
+
+                <div class="artists-grid-page">
+                    <div class="artist-card-page" data-category="painting">
+                        <div class="artist-image">
+                            <img src="https://picsum.photos/seed/artist1/400/400.jpg" alt="Artista 1">
+                        </div>
+                        <div class="artist-info">
+                            <h3>Carlos Mendoza</h3>
+                            <p class="artist-specialty">Pintor Abstracto</p>
+                            <p class="artist-bio">Carlos es conocido por sus vibrantes composiciones abstractas que exploran la relación entre el color y la emoción. Con más de 15 años de experiencia, su obra ha sido exhibida en galerías de todo el mundo.</p>
+                            <div class="artist-artworks">
+                                <h4>Obras destacadas</h4>
+                                <div class="artwork-thumbnails">
+                                    <img src="https://picsum.photos/seed/artwork1-1/150/150.jpg" alt="Obra 1">
+                                    <img src="https://picsum.photos/seed/artwork1-2/150/150.jpg" alt="Obra 2">
+                                    <img src="https://picsum.photos/seed/artwork1-3/150/150.jpg" alt="Obra 3">
+                                </div>
+                            </div>
+                            <a href="galeria1.html" class="btn">Ver perfil completo</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artist-card-page" data-category="sculpture">
+                        <div class="artist-image">
+                            <img src="https://picsum.photos/seed/artist2/400/400.jpg" alt="Artista 2">
+                        </div>
+                        <div class="artist-info">
+                            <h3>Elena Rodríguez</h3>
+                            <p class="artist-specialty">Escultora Contemporánea</p>
+                            <p class="artist-bio">Elena crea esculturas que desafían la gravedad y la percepción. Su trabajo explora la relación entre el espacio vacío y la forma, utilizando materiales tanto tradicionales como industriales.</p>
+                            <div class="artist-artworks">
+                                <h4>Obras destacadas</h4>
+                                <div class="artwork-thumbnails">
+                                    <img src="https://picsum.photos/seed/artwork2-1/150/150.jpg" alt="Obra 1">
+                                    <img src="https://picsum.photos/seed/artwork2-2/150/150.jpg" alt="Obra 2">
+                                    <img src="https://picsum.photos/seed/artwork2-3/150/150.jpg" alt="Obra 3">
+                                </div>
+                            </div>
+                            <a href="#" class="btn">Ver perfil completo</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artist-card-page" data-category="photography">
+                        <div class="artist-image">
+                            <img src="https://picsum.photos/seed/artist3/400/400.jpg" alt="Artista 3">
+                        </div>
+                        <div class="artist-info">
+                            <h3>Miguel Ángel Torres</h3>
+                            <p class="artist-specialty">Fotógrafo Documental</p>
+                            <p class="artist-bio">Miguel Ángel captura la esencia de la vida urbana a través de su lente. Su trabajo documental ha sido reconocido por su capacidad para encontrar la belleza en lo cotidiano.</p>
+                            <div class="artist-artworks">
+                                <h4>Obras destacadas</h4>
+                                <div class="artwork-thumbnails">
+                                    <img src="https://picsum.photos/seed/artwork3-1/150/150.jpg" alt="Obra 1">
+                                    <img src="https://picsum.photos/seed/artwork3-2/150/150.jpg" alt="Obra 2">
+                                    <img src="https://picsum.photos/seed/artwork3-3/150/150.jpg" alt="Obra 3">
+                                </div>
+                            </div>
+                            <a href="#" class="btn">Ver perfil completo</a>
+                        </div>
+                    </div>
+                    
+                    <div class="artist-card-page" data-category="digital">
+                        <div class="artist-image">
+                            <img src="https://picsum.photos/seed/artist4/400/400.jpg" alt="Artista 4">
+                        </div>
+                        <div class="artist-info">
+                            <h3>Sofía Herrera</h3>
+                            <p class="artist-specialty">Artista Digital</p>
+                            <p class="artist-bio">Sofía explora las fronteras entre el arte y la tecnología, creando piezas digitales que cuestionan nuestra relación con lo virtual y lo real. Su trabajo ha sido pionero en el arte digital en nuestro país.</p>
+                            <div class="artist-artworks">
+                                <h4>Obras destacadas</h4>
+                                <div class="artwork-thumbnails">
+                                    <img src="https://picsum.photos/seed/artwork4-1/150/150.jpg" alt="Obra 1">
+                                    <img src="https://picsum.photos/seed/artwork4-2/150/150.jpg" alt="Obra 2">
+                                    <img src="https://picsum.photos/seed/artwork4-3/150/150.jpg" alt="Obra 3">
+                                </div>
+                            </div>
+                            <a href="#" class="btn">Ver perfil completo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Galería de Arte</h3>
+                    <p>Desde 1985, comprometidos con la promoción del arte contemporáneo y la difusión de nuevos talentos.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="colecciones.html">Colecciones</a></li>
+                        <li><a href="#">Artistas</a></li>
+                        <li><a href="exposiciones.html">Exposiciones</a></li>
+                        <li><a href="tienda.html">Tienda</a></li>
+                        <li><a href="conocenos.html">Conócenos</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <p>Dirección: Calle San Andrés, 5  Zamora 49002</p>
+                    <p>Teléfono: 980 535 599</p>
+                    <p>Email: galeria@espacio36.es</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+            <p>&copy; 2025 Espacio 36. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="js/main.js"></script>
+    <script src="js/artists.js"></script>
+    <script src="js/carrito-global.js"></script>
+</body>
+</html>

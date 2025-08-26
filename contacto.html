@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Galería de Arte</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo"><a href="index.html">Espacio 36</a></h1>
+            <nav>   
+            <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="colecciones.html">Colecciones</a></li>
+        <li><a href="artistas.html">Artistas</a></li>
+        <li><a href="exposiciones.html">Exposiciones</a></li>
+        <li><a href="tienda.html">Tienda</a></li>
+        <li><a href="conocenos.html">Conócenos</a></li>
+        <li><a href="contacto.html"class="active">Contacto</a></li>
+        <li><a href="carrito.html" class="cart-icon"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a></li>
+    </ul>
+</nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Contacto</h2>
+                <p>Estamos aquí para ayudarte. Ponte en contacto con nosotros para cualquier consulta.</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Información de Contacto</h3>
+                        <p>Si tienes alguna pregunta sobre nuestras exposiciones, colecciones o artistas, no dudes en contactarnos a través de los siguientes medios:</p>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Dirección</h4>
+                                <p>Calle San Andrés, 5  49002 Zamora</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>980 535 599</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>galeria@espacio36.es</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horario</h4>
+                                <p>Lunes a Sábado</p>
+                                <p>Mañanas : 12:00 - 14:00</p>
+                                <p>Tardes : 18:00 - 21:30</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-media">
+                            <h4>Síguenos en redes sociales</h4>
+                            <div class="social-icons">
+                                <a href="https://www.facebook.com/gelo.blancoblanco"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-pinterest"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Envíanos un mensaje</h3>
+                        <p>Completa el siguiente formulario y nos pondremos en contacto contigo lo antes posible.</p>
+                        
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Nombre</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Asunto</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <button type="submit" class="btn">Enviar mensaje</button>
+                            </div>
+                        </form>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <h2>Encuéntranos</h2>
+                <div class="map-container">
+                    <img src="images/mapa galeria.png" alt="Mapa de la galería">
+                    <div class="map-button">
+                        <a href="https://www.google.es/maps/place/Espacio+36/@41.5034076,-5.7476815,524m/data=!3m1!1e3!4m6!3m5!1s0xd391e36b2abd9e5:0x6d9ddb619f8d1679!8m2!3d41.5033824!4d-5.7460461!16s%2Fg%2F11g8xfs3cf?hl=es&entry=ttu&g_ep=EgoyMDI1MDgxOS4wIKXMDSoASAFQAw%3D%3D" class="btn">Ver en Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Galería de Arte</h3>
+                    <p>Desde 1985, comprometidos con la promoción del arte contemporáneo y la difusión de nuevos talentos.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="colecciones.html">Colecciones</a></li>
+                        <li><a href="artistas.html">Artistas</a></li>
+                        <li><a href="exposiciones.html">Exposiciones</a></li>
+                        <li><a href="tienda.html">Tienda</a></li>
+                        <li><a href="conocenos.html">Conócenos</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <p>Dirección: Calle San Andrés, 5  Zamora 49002</p>
+                    <p>Teléfono: 980 535 599</p>
+                    <p>Email: galeria@espacio36.es</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/gelo.blancoblanco"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+            <p>&copy; 2025 Espacio 36. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/carrito-global.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+/* Page Header */
+.page-header {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://picsum.photos/seed/artists-header/1600/400.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 120px 0;
+    text-align: center;
+    color: #fff;
+    margin-top: 80px;
+}
+
+.page-header h2 {
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.page-header h2:after {
+    background-color: #fff;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Artists Page */
+.artists-page {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.artists-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #c9a961;
+    color: #fff;
+    border-color: #c9a961;
+}
+
+.artists-grid-page {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(1000px, 1fr));
+    gap: 60px;
+}
+
+.artist-card-page {
+    display: flex;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artist-card-page:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.artist-image {
+    flex: 0 0 40%;
+    overflow: hidden;
+}
+
+.artist-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.artist-card-page:hover .artist-image img {
+    transform: scale(1.05);
+}
+
+.artist-info {
+    flex: 0 0 60%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.artist-specialty {
+    color: #c9a961;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.artist-bio {
+    color: #666;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.artist-artworks h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.artwork-thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.artwork-thumbnails img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+.artwork-thumbnails img:hover {
+    transform: scale(1.1);
+}
+
+/* Responsive adjustments for artists page */
+@media (max-width: 1200px) {
+    .artists-grid-page {
+        grid-template-columns: 1fr;
+    }
+    
+    .artist-card-page {
+        flex-direction: column;
+    }
+    
+    .artist-image,
+    .artist-info {
+        flex: 1;
+    }
+    
+    .artist-image {
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .artists-page {
+        padding: 60px 0;
+    }
+    
+    .artist-info {
+        padding: 30px 20px;
+    }
+    
+    .artwork-thumbnails {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .filter-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .artist-info {
+        padding: 20px 15px;
+    }
+    
+    .artwork-thumbnails img {
+        width: 60px;
+        height: 60px;
+    }
+}

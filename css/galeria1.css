@@ -1,0 +1,392 @@
+/* Variables CSS para mantenibilidad */
+:root {
+    --primary: #c9a961;
+    --text: #333;
+    --light-text: #666;
+    --bg-light: #f9f9f9;
+    --bg-white: #fff;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 15px 30px rgba(0, 0, 0, 0.1);
+    --transition: transform 0.3s ease, box-shadow 0.3s ease;
+    --img-transition: transform 0.5s ease;
+    --border-radius: 8px;
+}
+
+/* Perfil del artista */
+.artist-profile {
+    padding: 80px 0 80px;
+    background-color: var(--bg-white);
+    padding-top: 140px;
+}
+
+.artist-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.artist-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+}
+
+.artist-image img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.artist-info {
+    flex: 2;
+    min-width: 300px;
+}
+
+.artist-info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.artist-specialty {
+    font-size: 1.2rem;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.artist-bio {
+    margin-bottom: 30px;
+}
+
+.artist-bio p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: var(--light-text);
+}
+
+.artist-awards h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.artist-awards ul {
+    list-style: none;
+    padding: 0;
+}
+
+.artist-awards li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    padding-left: 25px;
+}
+
+.artist-awards li:before {
+    content: '\f005';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+}
+
+/* Declaración del artista */
+.artist-statement {
+    padding: 60px 0;
+    background-color: var(--bg-light);
+}
+
+.artist-statement blockquote {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-style: italic;
+    color: var(--light-text);
+    font-size: 1.2rem;
+    line-height: 1.8;
+    position: relative;
+}
+
+.artist-statement blockquote:before {
+    content: '"';
+    font-size: 4rem;
+    color: var(--primary);
+    opacity: 0.3;
+    position: absolute;
+    left: -20px;
+    top: -20px;
+}
+
+.artist-statement blockquote footer {
+    text-align: right;
+    margin-top: 20px;
+    font-style: normal;
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* Obras del artista */
+.artist-artworks {
+    padding: 80px 0;
+    background-color: var(--bg-white);
+}
+
+.artwork-info .year {
+    color: var(--light-text);
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.artwork-info .technique {
+    color: var(--light-text);
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.artwork-info .dimensions {
+    color: var(--light-text);
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+/* Exposiciones del artista */
+.artist-exhibitions {
+    padding: 80px 0;
+    background-color: var(--bg-light);
+}
+
+.exhibitions-timeline {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.exhibition-item {
+    display: flex;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.exhibition-year {
+    flex: 0 0 100px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--primary);
+}
+
+.exhibition-details {
+    flex: 1;
+    padding-left: 30px;
+    position: relative;
+}
+
+.exhibition-details:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--primary);
+}
+
+.exhibition-details h3 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+.exhibition-details p {
+    color: var(--light-text);
+}
+
+/* Contacto del artista */
+.artist-contact {
+    padding: 60px 0;
+    background-color: var(--bg-white);
+    text-align: center;
+}
+
+.contact-info {
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    color: var(--light-text);
+}
+
+.contact-info a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.back-to-artists {
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .artist-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .artist-image {
+        max-width: 400px;
+    }
+    
+    .artist-info {
+        text-align: center;
+    }
+    
+    .artist-awards li {
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .artist-info h1 {
+        font-size: 2rem;
+    }
+    
+    .artist-statement blockquote {
+        font-size: 1.1rem;
+    }
+    
+    .exhibition-item {
+        flex-direction: column;
+    }
+    
+    .exhibition-year {
+        margin-bottom: 10px;
+    }
+    
+    .exhibition-details {
+        padding-left: 0;
+    }
+    
+    .exhibition-details:before {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .artist-info h1 {
+        font-size: 1.8rem;
+    }
+    
+    .artist-specialty {
+        font-size: 1rem;
+    }
+    
+    .artist-statement blockquote {
+        font-size: 1rem;
+    }
+    
+    .artwork-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Obras del artista - Estilos faltantes */
+.artist-artworks {
+    padding: 80px 0;
+    background-color: var(--bg-white);
+}
+
+.artist-artworks h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    text-align: center;
+    color: var(--text);
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.artist-artworks h2:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: var(--primary);
+}
+
+.artwork-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.artwork-card {
+    background-color: var(--bg-white);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.artwork-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.artwork-image {
+    overflow: hidden;
+}
+
+.artwork-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: var(--img-transition);
+}
+
+.artwork-card:hover .artwork-image img {
+    transform: scale(1.05);
+}
+
+.artwork-info {
+    padding: 20px;
+}
+
+.artwork-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.artwork-info .price {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin: 15px 0;
+}
+
+.btn-small {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: var(--primary);
+    color: var(--bg-white);
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.btn-small:hover {
+    background-color: #b09051;
+    color: var(--bg-white);
+}

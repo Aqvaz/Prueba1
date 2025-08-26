@@ -1,0 +1,146 @@
+/* Confirmation Section */
+.confirmation-section {
+    padding: 80px 0;
+    background-color: #fff;
+    min-height: 70vh;
+}
+
+.confirmation-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.confirmation-icon {
+    margin-bottom: 20px;
+}
+
+.confirmation-icon i {
+    font-size: 5rem;
+    color: #27ae60;
+}
+
+.confirmation-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.confirmation-container p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.order-details {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.order-details h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-info {
+    margin-bottom: 30px;
+}
+
+.order-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.order-row span:first-child {
+    font-weight: 600;
+    color: #666;
+}
+
+.order-items {
+    margin-bottom: 30px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.order-item-info h4 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.order-item-info p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.order-item-price {
+    font-weight: 600;
+    color: #333;
+}
+
+.order-shipping h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+#shipping-address p {
+    margin-bottom: 5px;
+}
+
+.confirmation-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Responsive adjustments for confirmation */
+@media (max-width: 768px) {
+    .confirmation-section {
+        padding: 60px 0;
+    }
+    
+    .confirmation-container {
+        padding: 30px 20px;
+    }
+    
+    .confirmation-container h1 {
+        font-size: 2rem;
+    }
+    
+    .confirmation-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-outline,
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .confirmation-container h1 {
+        font-size: 1.8rem;
+    }
+    
+    .confirmation-icon i {
+        font-size: 4rem;
+    }
+}
